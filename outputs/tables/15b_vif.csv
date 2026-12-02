@@ -1,0 +1,14 @@
+termo,vif
+"C(regiao, Treatment('Sudeste'))[T.Centro-Oeste]",1.1
+"C(regiao, Treatment('Sudeste'))[T.Nordeste]",1.25
+"C(regiao, Treatment('Sudeste'))[T.Norte]",1.11
+"C(regiao, Treatment('Sudeste'))[T.Sul]",1.15
+atrasado,1.02
+frete_pct_z,3.23
+preco_total_z,4.2
+peso_total_g_z,1.51
+prazo_estimado_z,1.54
+n_itens_z,1.31
+parcelas_max_z,1.2
+todos_mesmo_estado,1.69
+multi_vendedor,1.12

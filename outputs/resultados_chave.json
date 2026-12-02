@@ -1,0 +1,758 @@
+{
+  "n_pedidos_entregues": 96470,
+  "n_com_avaliacao": 95824,
+  "periodo": [
+    "2016-09-15",
+    "2018-08-29"
+  ],
+  "nota_media": 4.155879529136751,
+  "pct_nota_baixa": 12.806812489564201,
+  "pct_nota5": 59.22107196526966,
+  "taxa_atraso": 6.7730900798175595,
+  "dias_entrega_media": 12.558217098051976,
+  "dias_entrega_mediana": 10.217476851851853,
+  "prazo_estimado_mediana": 23.23087962962963,
+  "pct_entregue_antes_prazo": 91.88763346117965,
+  "pct_review_antes_entrega": 5.192853564868926,
+  "atraso_vs_nota": {
+    "nota_media_atrasado": 2.270490518727472,
+    "nota_media_no_prazo": 4.290386055923885,
+    "pct_baixa_atrasado": 62.419683435198245,
+    "pct_baixa_no_prazo": 9.267354628087162,
+    "pct_nota5_atrasado": 16.53345870553205,
+    "pct_nota5_no_prazo": 62.266471384009925,
+    "n_atrasado": 6381,
+    "n_no_prazo": 89443,
+    "mannwhitney_p": 0.0,
+    "rank_biserial": -0.6379916974646743,
+    "welch_diff": -2.0198955371964127,
+    "welch_ic95": [
+      -2.0591810456870627,
+      -1.9806100287057626
+    ],
+    "welch_t": -100.79084361802471,
+    "chi2": 15064.1489661392,
+    "chi2_p": 0.0,
+    "cramers_v": 0.39649266094841856,
+    "odds_ratio": 16.261811351821212,
+    "or_ic95": [
+      15.384294318914987,
+      17.189381778602854
+    ],
+    "risk_ratio": 6.735437019537263,
+    "rr_ic95": [
+      6.549584573171558,
+      6.926563255627221
+    ]
+  },
+  "faixas": {
+    "kw_H": 10382.126247133774,
+    "kw_p": 0.0,
+    "kw_eps2": 0.10834691302853985,
+    "rho_atraso_nota": -0.17644244393133116,
+    "rho_p": 0.0
+  },
+  "faixas_tabela": [
+    {
+      "faixa": "≥15 d antes",
+      "n": 34771,
+      "pct_pedidos": 36.29,
+      "nota_media": 4.32,
+      "ic95_inf": 4.31,
+      "ic95_sup": 4.34,
+      "pct_nota_baixa": 9.04,
+      "pct_nota_5": 64.28,
+      "pct_nota_1": 6.54,
+      "pct_nota_2": 2.5,
+      "pct_nota_3": 7.32,
+      "pct_nota_4": 19.36
+    },
+    {
+      "faixa": "8–14 d antes",
+      "n": 36158,
+      "pct_pedidos": 37.73,
+      "nota_media": 4.31,
+      "ic95_inf": 4.3,
+      "ic95_sup": 4.32,
+      "pct_nota_baixa": 8.91,
+      "pct_nota_5": 63.02,
+      "pct_nota_1": 6.41,
+      "pct_nota_2": 2.49,
+      "pct_nota_3": 7.74,
+      "pct_nota_4": 20.33
+    },
+    {
+      "faixa": "1–7 d antes",
+      "n": 17234,
+      "pct_pedidos": 17.99,
+      "nota_media": 4.2,
+      "ic95_inf": 4.18,
+      "ic95_sup": 4.22,
+      "pct_nota_baixa": 10.24,
+      "pct_nota_5": 57.49,
+      "pct_nota_1": 7.07,
+      "pct_nota_2": 3.17,
+      "pct_nota_3": 9.87,
+      "pct_nota_4": 22.4
+    },
+    {
+      "faixa": "No dia",
+      "n": 1280,
+      "pct_pedidos": 1.34,
+      "nota_media": 4.03,
+      "ic95_inf": 3.96,
+      "ic95_sup": 4.1,
+      "pct_nota_baixa": 12.42,
+      "pct_nota_5": 50.62,
+      "pct_nota_1": 8.52,
+      "pct_nota_2": 3.91,
+      "pct_nota_3": 13.91,
+      "pct_nota_4": 23.05
+    },
+    {
+      "faixa": "1–3 d atraso",
+      "n": 1852,
+      "pct_pedidos": 1.93,
+      "nota_media": 3.29,
+      "ic95_inf": 3.22,
+      "ic95_sup": 3.36,
+      "pct_nota_baixa": 32.13,
+      "pct_nota_5": 33.15,
+      "pct_nota_1": 25.11,
+      "pct_nota_2": 7.02,
+      "pct_nota_3": 14.69,
+      "pct_nota_4": 20.03
+    },
+    {
+      "faixa": "4–7 d atraso",
+      "n": 1748,
+      "pct_pedidos": 1.82,
+      "nota_media": 2.1,
+      "ic95_inf": 2.03,
+      "ic95_sup": 2.17,
+      "pct_nota_baixa": 67.68,
+      "pct_nota_5": 14.07,
+      "pct_nota_1": 58.58,
+      "pct_nota_2": 9.1,
+      "pct_nota_3": 9.84,
+      "pct_nota_4": 8.41
+    },
+    {
+      "faixa": "8–14 d atraso",
+      "n": 1446,
+      "pct_pedidos": 1.51,
+      "nota_media": 1.67,
+      "ic95_inf": 1.61,
+      "ic95_sup": 1.73,
+      "pct_nota_baixa": 80.15,
+      "pct_nota_5": 6.85,
+      "pct_nota_1": 70.61,
+      "pct_nota_2": 9.54,
+      "pct_nota_3": 8.85,
+      "pct_nota_4": 4.15
+    },
+    {
+      "faixa": ">14 d atraso",
+      "n": 1335,
+      "pct_pedidos": 1.39,
+      "nota_media": 1.72,
+      "ic95_inf": 1.66,
+      "ic95_sup": 1.79,
+      "pct_nota_baixa": 78.35,
+      "pct_nota_5": 7.19,
+      "pct_nota_1": 68.99,
+      "pct_nota_2": 9.36,
+      "pct_nota_3": 9.14,
+      "pct_nota_4": 5.32
+    }
+  ],
+  "spearman_nota": {
+    "Dias p/ entrega": -0.23457864310584894,
+    "Dias de atraso": -0.17644244393133116,
+    "Prazo estimado": -0.0555647182599268,
+    "Frete/preço": -0.031015208578059967,
+    "Preço total": -0.028807571063709132,
+    "Peso total": -0.03329592995476397,
+    "Nº de itens": -0.10738717290397044,
+    "Parcelas": -0.02136594299389575,
+    "Mesmo estado": 0.06188300242719167
+  },
+  "frete": {
+    "kw_H": 94.71222233949013,
+    "kw_p": 1.312059716963629e-19,
+    "kw_eps2": 0.0009884080266688595,
+    "rho": -0.031015208578059967,
+    "rho_p": 7.758839379555335e-22,
+    "rho_no_prazo": -0.03222189290361671,
+    "rho_no_prazo_p": 5.4730778774755055e-22,
+    "tabela": [
+      {
+        "quintil_frete": "Q1 (menor)",
+        "n": 19165,
+        "frete_pct_mediana": 0.08,
+        "nota_media": 4.2,
+        "pct_nota_baixa": 12.36,
+        "taxa_atraso": 6.63,
+        "dias_entrega_mediana": 9.16
+      },
+      {
+        "quintil_frete": "Q2",
+        "n": 19165,
+        "frete_pct_mediana": 0.15,
+        "nota_media": 4.18,
+        "pct_nota_baixa": 12.31,
+        "taxa_atraso": 6.52,
+        "dias_entrega_mediana": 9.84
+      },
+      {
+        "quintil_frete": "Q3",
+        "n": 19165,
+        "frete_pct_mediana": 0.22,
+        "nota_media": 4.17,
+        "pct_nota_baixa": 12.33,
+        "taxa_atraso": 6.32,
+        "dias_entrega_mediana": 10.05
+      },
+      {
+        "quintil_frete": "Q4",
+        "n": 19175,
+        "frete_pct_mediana": 0.34,
+        "nota_media": 4.13,
+        "pct_nota_baixa": 13.53,
+        "taxa_atraso": 6.85,
+        "dias_entrega_mediana": 10.89
+      },
+      {
+        "quintil_frete": "Q5 (maior)",
+        "n": 19154,
+        "frete_pct_mediana": 0.62,
+        "nota_media": 4.11,
+        "pct_nota_baixa": 13.51,
+        "taxa_atraso": 6.96,
+        "dias_entrega_mediana": 11.45
+      }
+    ]
+  },
+  "regiao": {
+    "chi2": 577.5752707391463,
+    "p": 1.1045957507272654e-123,
+    "dof": 4,
+    "cramers_v": 0.07737633514170936,
+    "kw_H": 14809.835254328253,
+    "kw_p": 0.0,
+    "kw_eps2": 0.15351911240220437,
+    "tabela": [
+      {
+        "regiao": "Centro-Oeste",
+        "pedidos": 5624,
+        "taxa_atraso": 6.53,
+        "dias_entrega_mediana": 13.28,
+        "nota_media": 4.13,
+        "pct_mesmo_estado": 1.53
+      },
+      {
+        "regiao": "Nordeste",
+        "pedidos": 9044,
+        "taxa_atraso": 12.72,
+        "dias_entrega_mediana": 17.32,
+        "nota_media": 3.97,
+        "pct_mesmo_estado": 1.49
+      },
+      {
+        "regiao": "Norte",
+        "pedidos": 1796,
+        "taxa_atraso": 8.57,
+        "dias_entrega_mediana": 20.16,
+        "nota_media": 4.03,
+        "pct_mesmo_estado": 0.0
+      },
+      {
+        "regiao": "Sudeste",
+        "pedidos": 66193,
+        "taxa_atraso": 6.12,
+        "dias_entrega_mediana": 8.71,
+        "nota_media": 4.18,
+        "pct_mesmo_estado": 50.02
+      },
+      {
+        "regiao": "Sul",
+        "pedidos": 13813,
+        "taxa_atraso": 5.9,
+        "dias_entrega_mediana": 12.12,
+        "nota_media": 4.19,
+        "pct_mesmo_estado": 9.03
+      }
+    ]
+  },
+  "uf_pior_atraso": [
+    {
+      "customer_state": "AL",
+      "pedidos": 397,
+      "taxa_atraso": 21.41,
+      "dias_entrega_media": 24.54,
+      "dias_entrega_mediana": 22.33,
+      "nota_media": 3.85,
+      "frete_pct_mediano": 0.33
+    },
+    {
+      "customer_state": "MA",
+      "pedidos": 717,
+      "taxa_atraso": 17.43,
+      "dias_entrega_media": 21.57,
+      "dias_entrega_mediana": 19.19,
+      "nota_media": 3.83,
+      "frete_pct_mediano": 0.38
+    },
+    {
+      "customer_state": "SE",
+      "pedidos": 335,
+      "taxa_atraso": 15.22,
+      "dias_entrega_media": 21.52,
+      "dias_entrega_mediana": 18.01,
+      "nota_media": 3.91,
+      "frete_pct_mediano": 0.35
+    },
+    {
+      "customer_state": "PI",
+      "pedidos": 476,
+      "taxa_atraso": 13.87,
+      "dias_entrega_media": 19.46,
+      "dias_entrega_mediana": 16.29,
+      "nota_media": 3.99,
+      "frete_pct_mediano": 0.33
+    },
+    {
+      "customer_state": "CE",
+      "pedidos": 1279,
+      "taxa_atraso": 13.76,
+      "dias_entrega_media": 21.27,
+      "dias_entrega_mediana": 18.21,
+      "nota_media": 3.94,
+      "frete_pct_mediano": 0.32
+    }
+  ],
+  "uf_melhor_atraso": [
+    {
+      "customer_state": "PR",
+      "pedidos": 4923,
+      "taxa_atraso": 4.04,
+      "dias_entrega_media": 11.99,
+      "dias_entrega_mediana": 10.43,
+      "nota_media": 4.24,
+      "frete_pct_mediano": 0.25
+    },
+    {
+      "customer_state": "SP",
+      "pedidos": 40494,
+      "taxa_atraso": 4.49,
+      "dias_entrega_media": 8.76,
+      "dias_entrega_mediana": 7.21,
+      "nota_media": 4.25,
+      "frete_pct_mediano": 0.19
+    },
+    {
+      "customer_state": "MG",
+      "pedidos": 11354,
+      "taxa_atraso": 4.57,
+      "dias_entrega_media": 12.01,
+      "dias_entrega_mediana": 10.31,
+      "nota_media": 4.19,
+      "frete_pct_mediano": 0.24
+    }
+  ],
+  "uf_maior_prazo": [
+    {
+      "customer_state": "AL",
+      "pedidos": 397,
+      "taxa_atraso": 21.41,
+      "dias_entrega_media": 24.54,
+      "dias_entrega_mediana": 22.33,
+      "nota_media": 3.85,
+      "frete_pct_mediano": 0.33
+    },
+    {
+      "customer_state": "PA",
+      "pedidos": 946,
+      "taxa_atraso": 11.21,
+      "dias_entrega_media": 23.77,
+      "dias_entrega_mediana": 21.08,
+      "nota_media": 3.91,
+      "frete_pct_mediano": 0.34
+    },
+    {
+      "customer_state": "MA",
+      "pedidos": 717,
+      "taxa_atraso": 17.43,
+      "dias_entrega_media": 21.57,
+      "dias_entrega_mediana": 19.19,
+      "nota_media": 3.83,
+      "frete_pct_mediano": 0.38
+    }
+  ],
+  "mesmo_estado": {
+    "pct_pedidos_mesmo_estado": 35.84015756193635,
+    "mediana_dias_mesmo": 6.551180555555556,
+    "mediana_dias_outro": 12.775405092592592,
+    "taxa_atraso_mesmo": 4.520607375271149,
+    "taxa_atraso_outro": 8.031343404152192,
+    "nota_media_mesmo": 4.268121635384839,
+    "nota_media_outro": 4.093118989895703,
+    "rb_dias": -0.593916885224826,
+    "p_dias": 0.0,
+    "chi2_atraso": 432.4499599377601,
+    "p_atraso": 4.760559044169954e-96,
+    "cramers_v_atraso": 0.06695326977181436,
+    "rb_nota": 0.06592488521995654,
+    "p_nota": 8.614842765239365e-82
+  },
+  "pct_vendedor_sp": 70.88835907536021,
+  "mensal": {
+    "n_meses": 20,
+    "spearman": -0.6556390977443608,
+    "spearman_p": 0.0016983661049514527,
+    "pearson": -0.9184465520588446,
+    "pearson_p": 1.1240926990045213e-08,
+    "mes_pior_atraso": "2018-03-01",
+    "pior_taxa": 18.963301442239043,
+    "nota_no_pior_mes": 3.812607944732297,
+    "mes_inicio": "2017-01-01",
+    "mes_fim": "2018-08-01"
+  },
+  "etapas": [
+    {
+      "etapa": "Aprovação do pagamento (horas)",
+      "mediana_no_prazo": 0.34,
+      "mediana_atrasados": 0.405,
+      "razao_medianas": 1.191,
+      "rank_biserial": 0.072,
+      "p_valor": 0.0,
+      "n_no_prazo": 89922,
+      "n_atrasados": 6534
+    },
+    {
+      "etapa": "Aprovação → postagem (dias)",
+      "mediana_no_prazo": 1.793,
+      "mediana_atrasados": 3.067,
+      "razao_medianas": 1.711,
+      "rank_biserial": 0.292,
+      "p_valor": 0.0,
+      "n_no_prazo": 88596,
+      "n_atrasados": 6509
+    },
+    {
+      "etapa": "Postagem → entrega ao cliente (dias)",
+      "mediana_no_prazo": 6.946,
+      "mediana_atrasados": 26.198,
+      "razao_medianas": 3.772,
+      "rank_biserial": 0.792,
+      "p_valor": 0.0,
+      "n_no_prazo": 89913,
+      "n_atrasados": 6533
+    },
+    {
+      "etapa": "Prazo prometido (dias)",
+      "mediana_no_prazo": 23.268,
+      "mediana_atrasados": 22.484,
+      "razao_medianas": 0.966,
+      "rank_biserial": -0.052,
+      "p_valor": 0.0,
+      "n_no_prazo": 89936,
+      "n_atrasados": 6534
+    }
+  ],
+  "logit_nota": {
+    "n": 95823,
+    "pseudo_r2": 0.16765859054579246,
+    "llr_p": 0.0,
+    "auc": 0.7284744902718921,
+    "vif_max": 4.204355369385532,
+    "coefs": [
+      {
+        "termo": "Intercept",
+        "odds_ratio": 0.0977,
+        "or_ic95_inf": 0.0941,
+        "or_ic95_sup": 0.1014,
+        "p_valor": 0.0,
+        "rotulo": "Intercepto"
+      },
+      {
+        "termo": "C(regiao, Treatment('Sudeste'))[T.Centro-Oeste]",
+        "odds_ratio": 0.9247,
+        "or_ic95_inf": 0.8431,
+        "or_ic95_sup": 1.0143,
+        "p_valor": 0.0971,
+        "rotulo": "Região Centro-Oeste (vs Sudeste)"
+      },
+      {
+        "termo": "C(regiao, Treatment('Sudeste'))[T.Nordeste]",
+        "odds_ratio": 0.8929,
+        "or_ic95_inf": 0.8274,
+        "or_ic95_sup": 0.9635,
+        "p_valor": 0.0035,
+        "rotulo": "Região Nordeste (vs Sudeste)"
+      },
+      {
+        "termo": "C(regiao, Treatment('Sudeste'))[T.Norte]",
+        "odds_ratio": 0.8255,
+        "or_ic95_inf": 0.7072,
+        "or_ic95_sup": 0.9636,
+        "p_valor": 0.0151,
+        "rotulo": "Região Norte (vs Sudeste)"
+      },
+      {
+        "termo": "C(regiao, Treatment('Sudeste'))[T.Sul]",
+        "odds_ratio": 0.8336,
+        "or_ic95_inf": 0.7808,
+        "or_ic95_sup": 0.89,
+        "p_valor": 0.0,
+        "rotulo": "Região Sul (vs Sudeste)"
+      },
+      {
+        "termo": "atrasado",
+        "odds_ratio": 19.0618,
+        "or_ic95_inf": 17.9888,
+        "or_ic95_sup": 20.1989,
+        "p_valor": 0.0,
+        "rotulo": "Pedido atrasado (sim vs não)"
+      },
+      {
+        "termo": "frete_pct_z",
+        "odds_ratio": 1.034,
+        "or_ic95_inf": 0.997,
+        "or_ic95_sup": 1.0724,
+        "p_valor": 0.072,
+        "rotulo": "Frete/preço (+1 DP de log)"
+      },
+      {
+        "termo": "preco_total_z",
+        "odds_ratio": 1.044,
+        "or_ic95_inf": 1.0006,
+        "or_ic95_sup": 1.0892,
+        "p_valor": 0.0471,
+        "rotulo": "Preço total (+1 DP de log)"
+      },
+      {
+        "termo": "peso_total_g_z",
+        "odds_ratio": 0.9895,
+        "or_ic95_inf": 0.9644,
+        "or_ic95_sup": 1.0152,
+        "p_valor": 0.4208,
+        "rotulo": "Peso total (+1 DP de log)"
+      },
+      {
+        "termo": "prazo_estimado_z",
+        "odds_ratio": 1.1907,
+        "or_ic95_inf": 1.1619,
+        "or_ic95_sup": 1.2202,
+        "p_valor": 0.0,
+        "rotulo": "Prazo estimado (+1 DP)"
+      },
+      {
+        "termo": "n_itens_z",
+        "odds_ratio": 1.33,
+        "or_ic95_inf": 1.3049,
+        "or_ic95_sup": 1.3556,
+        "p_valor": 0.0,
+        "rotulo": "Nº de itens (+1 DP de log)"
+      },
+      {
+        "termo": "parcelas_max_z",
+        "odds_ratio": 1.0414,
+        "or_ic95_inf": 1.0184,
+        "or_ic95_sup": 1.065,
+        "p_valor": 0.0004,
+        "rotulo": "Parcelas (+1 DP de log)"
+      },
+      {
+        "termo": "todos_mesmo_estado",
+        "odds_ratio": 0.9472,
+        "or_ic95_inf": 0.8945,
+        "or_ic95_sup": 1.003,
+        "p_valor": 0.0634,
+        "rotulo": "Vendedor na mesma UF"
+      },
+      {
+        "termo": "multi_vendedor",
+        "odds_ratio": 4.0242,
+        "or_ic95_inf": 3.558,
+        "or_ic95_sup": 4.5516,
+        "p_valor": 0.0,
+        "rotulo": "Mais de um vendedor"
+      }
+    ]
+  },
+  "logit_nota_severidade": {
+    "or_atrasado": 2.803103300016994,
+    "or_atrasado_ic95": [
+      2.416777227776053,
+      3.251184271459155
+    ],
+    "or_severidade": 1.741406404247823,
+    "or_severidade_ic95": [
+      1.6719134657721568,
+      1.8137878106955756
+    ],
+    "pseudo_r2": 0.17935233882972523,
+    "auc": 0.7305449332343017
+  },
+  "logit_atraso": {
+    "n": 96470,
+    "pseudo_r2": 0.04215197465658893,
+    "auc": 0.6613776055871748,
+    "coefs": [
+      {
+        "termo": "Intercept",
+        "odds_ratio": 0.0869,
+        "or_ic95_inf": 0.0834,
+        "or_ic95_sup": 0.0905,
+        "p_valor": 0.0,
+        "rotulo": "Intercepto"
+      },
+      {
+        "termo": "C(regiao, Treatment('Sudeste'))[T.Centro-Oeste]",
+        "odds_ratio": 0.9062,
+        "or_ic95_inf": 0.8087,
+        "or_ic95_sup": 1.0155,
+        "p_valor": 0.09,
+        "rotulo": "Região Centro-Oeste (vs Sudeste)"
+      },
+      {
+        "termo": "C(regiao, Treatment('Sudeste'))[T.Nordeste]",
+        "odds_ratio": 2.3646,
+        "or_ic95_inf": 2.1825,
+        "or_ic95_sup": 2.5619,
+        "p_valor": 0.0,
+        "rotulo": "Região Nordeste (vs Sudeste)"
+      },
+      {
+        "termo": "C(regiao, Treatment('Sudeste'))[T.Norte]",
+        "odds_ratio": 2.2185,
+        "or_ic95_inf": 1.853,
+        "or_ic95_sup": 2.656,
+        "p_valor": 0.0,
+        "rotulo": "Região Norte (vs Sudeste)"
+      },
+      {
+        "termo": "C(regiao, Treatment('Sudeste'))[T.Sul]",
+        "odds_ratio": 0.8599,
+        "or_ic95_inf": 0.793,
+        "or_ic95_sup": 0.9325,
+        "p_valor": 0.0003,
+        "rotulo": "Região Sul (vs Sudeste)"
+      },
+      {
+        "termo": "todos_mesmo_estado",
+        "odds_ratio": 0.3468,
+        "or_ic95_inf": 0.3216,
+        "or_ic95_sup": 0.374,
+        "p_valor": 0.0,
+        "rotulo": "Vendedor na mesma UF"
+      },
+      {
+        "termo": "peso_total_g_z",
+        "odds_ratio": 1.0896,
+        "or_ic95_inf": 1.0566,
+        "or_ic95_sup": 1.1237,
+        "p_valor": 0.0,
+        "rotulo": "Peso total (+1 DP de log)"
+      },
+      {
+        "termo": "frete_pct_z",
+        "odds_ratio": 1.0929,
+        "or_ic95_inf": 1.048,
+        "or_ic95_sup": 1.1398,
+        "p_valor": 0.0,
+        "rotulo": "Frete/preço (+1 DP de log)"
+      },
+      {
+        "termo": "preco_total_z",
+        "odds_ratio": 1.1386,
+        "or_ic95_inf": 1.086,
+        "or_ic95_sup": 1.1938,
+        "p_valor": 0.0,
+        "rotulo": "Preço total (+1 DP de log)"
+      },
+      {
+        "termo": "prazo_estimado_z",
+        "odds_ratio": 0.5558,
+        "or_ic95_inf": 0.5354,
+        "or_ic95_sup": 0.577,
+        "p_valor": 0.0,
+        "rotulo": "Prazo estimado (+1 DP)"
+      },
+      {
+        "termo": "n_itens_z",
+        "odds_ratio": 0.9217,
+        "or_ic95_inf": 0.8936,
+        "or_ic95_sup": 0.9507,
+        "p_valor": 0.0,
+        "rotulo": "Nº de itens (+1 DP de log)"
+      },
+      {
+        "termo": "multi_vendedor",
+        "odds_ratio": 0.1565,
+        "or_ic95_inf": 0.09,
+        "or_ic95_sup": 0.2722,
+        "p_valor": 0.0,
+        "rotulo": "Mais de um vendedor"
+      }
+    ]
+  },
+  "sensibilidade": [
+    {
+      "cenario": "Modelo base (nota ≤ 2)",
+      "n": 95823,
+      "odds_ratio_atrasado": 19.062,
+      "ic95_inf": 17.989,
+      "ic95_sup": 20.199
+    },
+    {
+      "cenario": "Desfecho mais severo (nota = 1)",
+      "n": 95823,
+      "odds_ratio_atrasado": 19.467,
+      "ic95_inf": 18.351,
+      "ic95_sup": 20.651
+    },
+    {
+      "cenario": "Desfecho mais amplo (nota ≤ 3)",
+      "n": 95823,
+      "odds_ratio_atrasado": 14.445,
+      "ic95_inf": 13.613,
+      "ic95_sup": 15.329
+    },
+    {
+      "cenario": "Só pedidos de 1 vendedor",
+      "n": 94562,
+      "odds_ratio_atrasado": 19.199,
+      "ic95_inf": 18.116,
+      "ic95_sup": 20.347
+    },
+    {
+      "cenario": "Sem cronologia inconsistente",
+      "n": 94457,
+      "odds_ratio_atrasado": 19.106,
+      "ic95_inf": 18.027,
+      "ic95_sup": 20.25
+    },
+    {
+      "cenario": "Sem outliers extremos de preço/frete/peso/prazo",
+      "n": 82285,
+      "odds_ratio_atrasado": 17.417,
+      "ic95_inf": 16.276,
+      "ic95_sup": 18.639
+    },
+    {
+      "cenario": "Só 2018 (jan–ago)",
+      "n": 52462,
+      "odds_ratio_atrasado": 20.085,
+      "ic95_inf": 18.631,
+      "ic95_sup": 21.653
+    }
+  ],
+  "n_categorias_1000": 22,
+  "volume": {
+    "registros_brutos": 550759,
+    "itens_processados": 112650,
+    "pedidos_analiticos": 96470
+  }
+}

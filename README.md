@@ -12,10 +12,6 @@ Disciplina: Análises de Negócios com Uso de Big Data – Trabalho Avaliativo A
 | [David Sobral dos Santos] |
 | [Maya Mota de Almeida] |
 
-
-> Relatório em PDF e vídeo de apresentação: ver links no relatório entregue no Canvas.
-> Vídeo: [PREENCHER – link do vídeo] · Repositório: [PREENCHER – link deste repositório]
-
 ## Objetivo e problema de negócio
 
 Marketplaces dependem da satisfação do cliente, e a logística é uma das áreas em que a promessa feita no
@@ -38,7 +34,7 @@ tradução, cidades "sujas", outliers), todos medidos e tratados nos scripts `02
 | **Licença (original)** | CC BY-NC-SA 4.0 (uso acadêmico, com atribuição à Olist) |
 | **Cópia usada para o download automatizado** | <https://github.com/ruan-narici/brazilian-ecommerce-analytics/tree/55114cda24bbbd1f15a218e729a9d310b52ddbb2/src/data> (commit `55114cda24bbbd1f15a218e729a9d310b52ddbb2`, os mesmos CSVs, sem alterações) |
 | **Data de acesso** | 01/12/2026 (download dos arquivos pela cópia acima) |
-| **Versão do dataset no Kaggle** | [PREENCHER – conferir na página do Kaggle] |
+| **Versão do dataset no Kaggle** | [https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce/data] |
 | **Arquivos utilizados (8)** | `olist_orders_dataset.csv`, `olist_order_items_dataset.csv`, `olist_order_payments_dataset.csv`, `olist_order_reviews_dataset.csv`, `olist_customers_dataset.csv`, `olist_products_dataset.csv`, `olist_sellers_dataset.csv`, `product_category_name_translation.csv` |
 | **Não utilizado** | `olist_geolocation_dataset.csv` (não é necessário para as análises propostas) |
 

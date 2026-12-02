@@ -1,0 +1,16 @@
+termo,odds_ratio,or_ic95_inf,or_ic95_sup,p_valor
+Intercept,0.1104,0.1062,0.1148,0.0
+"C(regiao, Treatment('Sudeste'))[T.Centro-Oeste]",0.9517,0.8671,1.0446,0.2977
+"C(regiao, Treatment('Sudeste'))[T.Nordeste]",0.883,0.8165,0.9548,0.0018
+"C(regiao, Treatment('Sudeste'))[T.Norte]",0.8339,0.7121,0.9765,0.0241
+"C(regiao, Treatment('Sudeste'))[T.Sul]",0.8533,0.7987,0.9116,0.0
+atrasado,2.8031,2.4168,3.2512,0.0
+frete_pct_z,1.0336,0.9961,1.0724,0.0797
+preco_total_z,1.0411,0.9973,1.0869,0.0663
+peso_total_g_z,0.9891,0.9637,1.0151,0.4069
+prazo_estimado_z,1.1774,1.1486,1.2069,0.0
+n_itens_z,1.3341,1.3089,1.3598,0.0
+parcelas_max_z,1.041,1.0177,1.0649,0.0005
+todos_mesmo_estado,0.9803,0.9253,1.0385,0.4983
+multi_vendedor,4.0195,3.5544,4.5455,0.0
+dias_atraso_pos_z,1.7414,1.6719,1.8138,0.0

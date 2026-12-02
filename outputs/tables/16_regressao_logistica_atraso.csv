@@ -1,0 +1,13 @@
+termo,odds_ratio,or_ic95_inf,or_ic95_sup,p_valor,rotulo
+Intercept,0.0869,0.0834,0.0905,0.0,Intercepto
+"C(regiao, Treatment('Sudeste'))[T.Centro-Oeste]",0.9062,0.8087,1.0155,0.09,Região Centro-Oeste (vs Sudeste)
+"C(regiao, Treatment('Sudeste'))[T.Nordeste]",2.3646,2.1825,2.5619,0.0,Região Nordeste (vs Sudeste)
+"C(regiao, Treatment('Sudeste'))[T.Norte]",2.2185,1.853,2.656,0.0,Região Norte (vs Sudeste)
+"C(regiao, Treatment('Sudeste'))[T.Sul]",0.8599,0.793,0.9325,0.0003,Região Sul (vs Sudeste)
+todos_mesmo_estado,0.3468,0.3216,0.374,0.0,Vendedor na mesma UF
+peso_total_g_z,1.0896,1.0566,1.1237,0.0,Peso total (+1 DP de log)
+frete_pct_z,1.0929,1.048,1.1398,0.0,Frete/preço (+1 DP de log)
+preco_total_z,1.1386,1.086,1.1938,0.0,Preço total (+1 DP de log)
+prazo_estimado_z,0.5558,0.5354,0.577,0.0,Prazo estimado (+1 DP)
+n_itens_z,0.9217,0.8936,0.9507,0.0,Nº de itens (+1 DP de log)
+multi_vendedor,0.1565,0.09,0.2722,0.0,Mais de um vendedor

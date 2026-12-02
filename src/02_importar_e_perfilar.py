@@ -1,16 +1,3 @@
-"""
-02 - Importação para Parquet e diagnóstico de qualidade (perfilamento).
-
-Entradas : data/raw/*.csv
-Saídas   : data/interim/*.parquet           (tabelas tipadas, ainda SEM tratamento)
-           outputs/tables/01_perfil_nulos.csv
-           outputs/tables/02_problemas_qualidade.csv
-           outputs/tables/02b_formatos_tamanho.csv
-           outputs/figures/f01_nulos.png
-
-Nenhum dado é alterado aqui: o objetivo é MEDIR os problemas. As decisões de
-tratamento ficam registradas na coluna "tratamento" e são executadas no script 03.
-"""
 import re
 import unicodedata
 

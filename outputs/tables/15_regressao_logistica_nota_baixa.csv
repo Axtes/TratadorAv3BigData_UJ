@@ -1,0 +1,15 @@
+termo,coef,odds_ratio,or_ic95_inf,or_ic95_sup,p_valor,rotulo
+Intercept,-2.3259,0.0977,0.0941,0.1014,0.0,Intercepto
+"C(regiao, Treatment('Sudeste'))[T.Centro-Oeste]",-0.0782,0.9247,0.8431,1.0143,0.0971,Região Centro-Oeste (vs Sudeste)
+"C(regiao, Treatment('Sudeste'))[T.Nordeste]",-0.1133,0.8929,0.8274,0.9635,0.0035,Região Nordeste (vs Sudeste)
+"C(regiao, Treatment('Sudeste'))[T.Norte]",-0.1917,0.8255,0.7072,0.9636,0.0151,Região Norte (vs Sudeste)
+"C(regiao, Treatment('Sudeste'))[T.Sul]",-0.182,0.8336,0.7808,0.89,0.0,Região Sul (vs Sudeste)
+atrasado,2.9477,19.0618,17.9888,20.1989,0.0,Pedido atrasado (sim vs não)
+frete_pct_z,0.0334,1.034,0.997,1.0724,0.072,Frete/preço (+1 DP de log)
+preco_total_z,0.043,1.044,1.0006,1.0892,0.0471,Preço total (+1 DP de log)
+peso_total_g_z,-0.0105,0.9895,0.9644,1.0152,0.4208,Peso total (+1 DP de log)
+prazo_estimado_z,0.1745,1.1907,1.1619,1.2202,0.0,Prazo estimado (+1 DP)
+n_itens_z,0.2852,1.33,1.3049,1.3556,0.0,Nº de itens (+1 DP de log)
+parcelas_max_z,0.0406,1.0414,1.0184,1.065,0.0004,Parcelas (+1 DP de log)
+todos_mesmo_estado,-0.0542,0.9472,0.8945,1.003,0.0634,Vendedor na mesma UF
+multi_vendedor,1.3923,4.0242,3.558,4.5516,0.0,Mais de um vendedor

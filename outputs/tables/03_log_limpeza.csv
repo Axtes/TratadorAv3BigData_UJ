@@ -1,0 +1,13 @@
+etapa,descricao,registros_antes,registros_depois,afetados
+P22/P23,Produtos com categoria ausente -> 'sem_categoria'; 2 categorias traduzidas manualmente,32951,32951,0
+P24/P25,Peso/dimensões ausentes ou 0 g imputados pela mediana da categoria,6,0,6
+P27,Cidades de vendedores normalizadas (únicas 611 -> 588; 2 viraram NaN por serem CEP/lixo),611,588,23
+E1,Manter apenas pedidos com status 'delivered' (demais não têm desfecho de entrega),99441,96478,2963
+E2,Remover entregues sem data de entrega ao cliente (P04),96478,96470,8
+E3,Pedidos com cronologia inconsistente SINALIZADOS (mantidos; durações derivadas ficam NaN),96470,96470,0
+E4,"Tabela de itens enriquecida (produto, vendedor, cliente) e outliers sinalizados",112650,112650,0
+E5,Itens agregados por pedido (pedidos entregues sem item seriam descartados),96470,96470,0
+E6,Pagamentos agregados por pedido (parcelas 0 -> 1); pedidos sem pagamento ficam NaN,96470,96470,0
+E7,Avaliações deduplicadas por pedido (mantida a mais recente),99224,98673,551
+E8,Pedidos entregues SEM avaliação (646) mantidos para a análise logística; excluídos só das análises de nota,96470,96470,0
+E9,"Outliers extremos (3x IQR) sinalizados e versões winsorizadas p1-p99 criadas; nenhum removido (valores plausíveis: itens caros, destinos remotos)",96470,96470,0
