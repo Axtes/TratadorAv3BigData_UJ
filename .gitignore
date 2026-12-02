@@ -1,0 +1,8 @@
+# dados (obtidos pelo script 01; não versionados)
+data/raw/
+data/interim/
+data/processed/
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
