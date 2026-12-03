@@ -1,8 +1,0 @@
-cenario,n,odds_ratio_atrasado,ic95_inf,ic95_sup
-Modelo base (nota ≤ 2),95823,19.062,17.989,20.199
-Desfecho mais severo (nota = 1),95823,19.467,18.351,20.651
-Desfecho mais amplo (nota ≤ 3),95823,14.445,13.613,15.329
-Só pedidos de 1 vendedor,94562,19.199,18.116,20.347
-Sem cronologia inconsistente,94457,19.106,18.027,20.25
-Sem outliers extremos de preço/frete/peso/prazo,82285,17.417,16.276,18.639
-Só 2018 (jan–ago),52462,20.085,18.631,21.653

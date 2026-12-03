@@ -1,5 +1,0 @@
-etapa,mediana_no_prazo,mediana_atrasados,razao_medianas,rank_biserial,p_valor,n_no_prazo,n_atrasados
-Aprovação do pagamento (horas),0.3399,0.4049,1.1913,0.0718,0.0,89922,6534
-Aprovação → postagem (dias),1.7926,3.0665,1.7107,0.2917,0.0,88596,6509
-Postagem → entrega ao cliente (dias),6.9456,26.1981,3.7719,0.7925,0.0,89913,6533
-Prazo prometido (dias),23.2676,22.4845,0.9663,-0.0523,0.0,89936,6534
