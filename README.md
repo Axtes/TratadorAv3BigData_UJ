@@ -10,7 +10,7 @@ Disciplina: Análises de Negócios com Uso de Big Data – Trabalho Avaliativo A
 |---|
 | [Antônio Carlos Sá Barreto Ferreira] |
 | [David Sobral dos Santos] |
-| [Maya Mota de Almeida] |
+| [Maya Mota Sena de Almeida] |
 
 ## Objetivo e problema de negócio
 
